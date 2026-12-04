@@ -293,7 +293,6 @@ const projects = {
     
         photos: [
             "Images/dream-angels/look-017-details.png",
-            "Images/dream-angels/look-017-details-1.jpg"
         ]
     },
 
