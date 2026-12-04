@@ -333,6 +333,24 @@ const projects = {
         ]
     },
 
+    "look-020": {
+        number: "MODEL 020",
+        title: "Melody",   
+
+        materials: `
+            Embroidered tulle with lurex threads; matching motif and trim.
+        `,
+        role: `
+            Collaborated with the design team to ensure aesthetic, color and quality standards were met. Worked closely with Product Development to ensure embroidery was within cost and MOQ targets.
+        `,
+
+        photos: [
+            "Images/dream-angels/look-020-details.png",
+            "Images/dream-angels/look-020-details-1.png",
+            "Images/dream-angels/look-020-details-2.png"
+        ]
+    }
+
 };
 
 
