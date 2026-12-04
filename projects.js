@@ -361,11 +361,13 @@ const projects = {
 
         role: `
             Worked closely with design, technical design, product development and vendors to execute fit, construction, aesthetic, color, cost and MOQ.
+        `,
 
         photos: [
             "Images/very-sexy/look-021.png"
         ]
     },
+
     "look-022": {
         number: "MODEL 022",
         title: "Rhinestone Chain Body Jewelry",
@@ -376,6 +378,7 @@ const projects = {
 
         role: `
             Worked closely with design, technical design, product development and vendors to execute fit, construction, aesthetic, color, cost and MOQ.
+        `,
 
         photos: [
             "Images/very-sexy/look-022.png"
