@@ -16,7 +16,7 @@ const projects = {
         `,
 
         photos: [
-              "Images/Atelier/look-001.png",
+            "Images/Atelier/look-001.png",
             "Images/Atelier/look-001-details.png",
         ]
     },
