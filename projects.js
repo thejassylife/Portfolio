@@ -16,6 +16,7 @@ const projects = {
         `,
 
         photos: [
+              "Images/Atelier/look-001.png",
             "Images/Atelier/look-001-details.png",
         ]
     },
@@ -33,6 +34,7 @@ const projects = {
         `,
 
         photos: [
+              "Images/Atelier/look-002.png",
             "Images/Atelier/look-002-details.png"
         ]
     },
@@ -50,6 +52,7 @@ const projects = {
         `,
 
         photos: [
+              "Images/Atelier/look-003.png",
             "Images/Atelier/look-003-details.png"
         ]
     },
