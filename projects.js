@@ -349,7 +349,105 @@ const projects = {
             "Images/dream-angels/look-020-details-1.png",
             "Images/dream-angels/look-020-details-2.png"
         ]
-    }
+    },
+
+"look-021": {
+        number: "MODEL 021",
+        title: "Floral Body Jewelry",
+
+        materials: `
+            Metal, floral body jewelry bra with multi-color stones.
+        `,
+
+        role: `
+            Worked closely with design, technical design, product development and vendors to execute fit, construction, aesthetic, color, cost and MOQ.
+
+        photos: [
+            "Images/very-sexy/look-021.png"
+        ]
+    },
+    "look-022": {
+        number: "MODEL 022",
+        title: "Rhinestone Chain Body Jewelry",
+
+        materials: `
+            Metal chain body jewelry.
+        `,
+
+        role: `
+            Worked closely with design, technical design, product development and vendors to execute fit, construction, aesthetic, color, cost and MOQ.
+
+        photos: [
+            "Images/very-sexy/look-022.png"
+        ]
+    },
+
+    "look-023": {
+        number: "MODEL 023",
+        title: "Rhinestone Garter Body Jewelry", 
+
+        materials: `
+            Metal garter body jewelry with rhinestones logo embellishment.
+        `,
+        role: `
+            Worked closely with design, technical design, product development and vendors to execute fit, construction, aesthetic, color, cost and MOQ.
+        `,
+
+        photos: [
+            "Images/very-sexy/look-023.png"
+        ]
+    },
+
+    "look-024": {
+        number: "MODEL 024",
+        title: "Rhinestone Baby Doll Body Jewelry",
+
+        materials: `
+            Metal chain body jewelry.
+        `,
+
+        role: `
+            Worked closely with design, technical design, product development and vendors to execute fit, construction, aesthetic, color, cost and MOQ.
+        `,
+
+        photos: [
+            "Images/very-sexy/look-024.png"
+        ]
+    },
+
+    "look-025": {
+        number: "MODEL 025",
+        title: "Rhinestone Bra Body Jewelry",
+
+        materials: `
+            Metal chain bra body jewelry.
+        `,
+
+        role: `
+            Worked closely with design, technical design, product development and vendors to execute fit, construction, aesthetic, color, cost and MOQ.
+        `,
+
+        photos: [
+            "Images/very-sexy/look-025.png"
+        ]
+    },
+
+    "look-026": {
+        number: "MODEL 026",
+        title: "Rhinestone Neck Body Jewelry",
+
+        materials: `
+            Metal chain body jewelry worn as a halter.
+        `,
+
+        role: `
+            Worked closely with design, technical design, product development and vendors to execute fit, construction, aesthetic, color, cost and MOQ.
+        `,
+
+        photos: [
+            "Images/very-sexy/look-026.png"
+        ]
+    }   
 
 };
 
