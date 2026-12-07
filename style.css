@@ -132,7 +132,16 @@ body.contact {
     background-attachment: fixed;
     min-height: 100vh;
 }
-    
+ /*ABOUT PAGE */
+body.about {
+    margin: 0;
+    background-image: url("Images/Background/Background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}   
         /* Scroll Box */
         .scroll-box {
          width: 500px; /* Make the box 500 pixels wide */
