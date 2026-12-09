@@ -135,7 +135,7 @@ body.contact {
  /*ABOUT PAGE */
 body.about {
     margin: 0;
-    background-image: url("Images/Background/Background.png");
+    background-image: url("Images/about/about-me.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
