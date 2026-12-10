@@ -34,7 +34,7 @@ body.landing {
 
 
 /* MOBILE LANDING PAGE */
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 800px) {
 
     body.landing {
         overflow: hidden;
@@ -56,24 +56,6 @@ body.landing {
         transform: scale(1.5);
     }
 }
-
-/* MOBILE ABOUT PAGE */
-@media screen and (max-width: 768px) {
-
-    body.about {
-        background-color: #fce3eb;
-        background-size: 100% auto;
-        background-position: center center;
-        background-attachment: scroll;
-    }
-    .about-image {
-        width: 100%;
-        height: 100%;
-        object-fit: contain;
-        transform: scale(1.5);
-    }
-}
-
 
 /* NAVIGATION LAYOUT */
 
@@ -137,6 +119,15 @@ body.about {
     background-repeat: no-repeat;
     background-attachment: fixed;
     min-height: 100vh;
+}
+
+.about-image {
+    display: block;
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+    object-fit: contain;
+    object-position: center;
 }
 
 /* PORTFOLIO PAGE */
