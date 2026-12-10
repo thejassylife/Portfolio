@@ -34,7 +34,7 @@ body.landing {
 
 
 /* MOBILE LANDING PAGE */
-@media screen and (max-width: 800px) {
+@media screen and (max-width: 768px) {
 
     body.landing {
         overflow: hidden;
@@ -131,7 +131,7 @@ body.about {
 }
 
 /* MOBILE ABOUT PAGE */
-@media screen and (max-width: 800px) {
+@media screen and (max-width: 768px) {
 
     body.about {
         overflow: hidden;
