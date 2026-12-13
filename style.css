@@ -171,6 +171,42 @@ body.contact {
     min-height: 100vh;
 }
 
+.contact-image {
+    display: block;
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* MOBILE CONTACT PAGE */
+@media screen and (max-width: 768px) {
+
+    body.contact {
+        overflow: hidden;
+    }
+
+    body.contact .navbar {
+        position: relative;
+        z-index: 1;
+    }
+
+    .contact-image {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        transform: translateY(8px) scale(1.6);
+    }
+}
+.contact-image {
+    display: block;
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+    object-fit: contain;
+    object-position: center;
+}
 
 /* CONTACT SECTION */
 
