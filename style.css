@@ -171,6 +171,59 @@ body.contact {
     min-height: 100vh;
 }
 
+
+/* CONTACT SECTION */
+
+.contact-section {
+    padding: 80px 20px;
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.contact-section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.contact-section p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.contact-section a {
+    display: inline-block;
+    color: #8b6478;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 1px solid #8b6478;
+    padding-bottom: 4px;
+    transition: all 0.3s ease;
+}
+
+.contact-section a:hover {
+    color: #333;
+    border-color: #333;
+}
+
+/* MOBILE STYLING */
+
+@media (max-width: 600px) {
+    .contact-section {
+        padding: 55px 25px;
+    }
+
+    .contact-section h2 {
+        font-size: 1.8rem;
+    }
+
+    .contact-section p {
+        font-size: 1rem;
+    }
+}
+
+
 /* Scroll Box */
         .scroll-box {
          width: 500px; /* Make the box 500 pixels wide */
