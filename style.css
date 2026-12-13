@@ -184,6 +184,8 @@ body.contact {
 .contact-section h2 {
     font-size: 2.2rem;
     margin-bottom: 20px;
+        font-family: "Playfair Display", serif;
+         color: #c65d7b;
 }
 
 .contact-section p {
