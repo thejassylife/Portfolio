@@ -158,14 +158,14 @@ body.about {
 .about-text-box h1 {
     margin-bottom: 18px;
     color: #b85b76;
-    font-family: "Playfair Display", serif;
+    font-family: "Biro Script", cursive;
     font-size: 32px;
 }
 
 .about-text-box p {
     margin-bottom: 16px;
     font-family: "Biro Script", cursive;
-    font-size: 15px;
+    font-size: 19px;
     line-height: 1.8;
     text-align: justify;
 }
@@ -302,7 +302,7 @@ font-family: "DM Sans", sans-serif;
 
 .casting-header h1,
 .modal-content h2 {
-    font-family: "Playfair Display", serif;
+    font-family: "Biro Script", cursive;
 }
 
 .model-number,
