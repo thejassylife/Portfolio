@@ -164,12 +164,6 @@ body.about {
     text-align: justify;
 }
 
-.about-text-box .about-signoff {
-    clear: both;
-    margin-bottom: 0;
-    text-align: left;
-}
-
 @media screen and (max-width: 600px) {
     .about-content {
         margin: 15px auto 35px;
