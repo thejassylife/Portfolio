@@ -110,6 +110,17 @@ font-family: "DM Sans", sans-serif;
     }
 }
 
+/* ABOUT PAGE */
+body.about {
+    margin: 0;
+    background-image: url("Images/Background/Background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
 /* PORTFOLIO PAGE */
 body.portfolio {
     margin: 0;
