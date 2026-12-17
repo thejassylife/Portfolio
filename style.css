@@ -171,7 +171,45 @@ body.about {
     color: #c65d7b;
     margin-top: 35px;
     margin-bottom: 0;
+
 }
+
+.about-photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.polaroid {
+  background: #fffdf9;
+  padding: 12px 12px 25px;
+  width: min(100%, 320px);
+  box-shadow: 0 8px 25px rgba(70, 40, 50, 0.18);
+  transform: rotate(-4deg);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.polaroid:hover {
+  transform: rotate(0deg) translateY(-6px);
+  box-shadow: 0 14px 30px rgba(70, 40, 50, 0.22);
+}
+
+.polaroid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.polaroid-caption {
+  margin: 16px 0 0;
+  text-align: center;
+  font-family: cursive;
+  font-size: 1.15rem;
+  color: #805568;
+}
+
 
 /* MOBILE ABOUT PAGE */
 
