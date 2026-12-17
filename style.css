@@ -121,6 +121,79 @@ body.about {
     min-height: 100vh;
 }
 
+.about-content {
+    max-width: 900px;
+    margin: 30px auto 60px;
+    padding: 0 24px;
+}
+
+.about-text-box {
+    overflow: auto;
+    padding: 32px;
+    background: rgba(255, 253, 248, 0.94);
+    border: 1px solid rgba(198, 93, 123, 0.3);
+    box-shadow: 0 4px 18px rgba(80, 50, 50, 0.12);
+    color: #543943;
+}
+
+.about-photo {
+    float: left;
+    width: 190px;
+    max-width: 40%;
+    height: auto;
+    margin: 0 30px 22px 4px;
+    padding: 7px 7px 25px;
+    background: #fffdf8;
+    border: 1px solid rgba(80, 50, 50, 0.12);
+    box-shadow: 0 4px 12px rgba(80, 50, 50, 0.2);
+    transform: rotate(-2deg);
+}
+
+.about-text-box h1 {
+    margin-bottom: 18px;
+    color: #b85b76;
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+}
+
+.about-text-box p {
+    margin-bottom: 16px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.about-text-box .about-signoff {
+    clear: both;
+    margin-bottom: 0;
+    text-align: left;
+}
+
+@media screen and (max-width: 600px) {
+    .about-content {
+        margin: 15px auto 35px;
+        padding: 0 15px;
+    }
+
+    .about-text-box {
+        padding: 22px;
+    }
+
+    .about-photo {
+        width: 125px;
+        margin-right: 18px;
+    }
+
+    .about-text-box h1 {
+        font-size: 27px;
+    }
+
+    .about-text-box p {
+        font-size: 14px;
+    }
+}
+
 /* PORTFOLIO PAGE */
 body.portfolio {
     margin: 0;
