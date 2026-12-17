@@ -174,24 +174,31 @@ body.about {
 
 }
 
+
+.about-story {
+  display: flow-root;
+  text-align: left;
+  line-height: 1.8;
+}
+
 .about-photo {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 25px;
+  float: right;
+  width: 280px;
+  margin: 5px 0 25px 35px;
+  position: relative;
+  z-index: 2;
 }
 
 .polaroid {
   background: #fffdf9;
   padding: 12px 12px 25px;
-  width: min(100%, 320px);
   box-shadow: 0 8px 25px rgba(70, 40, 50, 0.18);
-  transform: rotate(-4deg);
+  transform: rotate(4deg);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .polaroid:hover {
-  transform: rotate(0deg) translateY(-6px);
+  transform: rotate(0deg) translateY(-5px);
   box-shadow: 0 14px 30px rgba(70, 40, 50, 0.22);
 }
 
@@ -203,13 +210,19 @@ body.about {
 }
 
 .polaroid-caption {
-  margin: 16px 0 0;
+  margin: 15px 0 0;
   text-align: center;
   font-family: cursive;
-  font-size: 1.15rem;
+  font-size: 1.1rem;
   color: #805568;
 }
 
+@media (max-width: 650px) {
+  .about-photo {
+    float: none;
+    width: min(75%, 260px);
+    margin: 15px auto 30px;
+  }
 
 /* MOBILE ABOUT PAGE */
 
