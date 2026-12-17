@@ -1,6 +1,12 @@
 
         @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
+@font-face {
+    font-family: "Biro Script";
+    src: url("Fonts/Biro_Script_reduced.otf") format("opentype");
+    font-display: swap;
+}
+
         * {
             margin: 0;
             padding: 0;
@@ -158,7 +164,7 @@ body.about {
 
 .about-text-box p {
     margin-bottom: 16px;
-    font-family: "DM Sans", sans-serif;
+    font-family: "Biro Script", cursive;
     font-size: 15px;
     line-height: 1.8;
     text-align: justify;
