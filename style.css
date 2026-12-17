@@ -110,45 +110,97 @@ font-family: "DM Sans", sans-serif;
     }
 }
 
-/* ABOUT PAGE */
+
+/* ABOUT PAGE - HTML CONTENT */
+
 body.about {
     margin: 0;
+    min-height: 100vh;
+
     background-image: url("Images/Background/Background.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    min-height: 100vh;
 }
 
-.about-image {
-    display: block;
-    width: 100%;
-    height: 100vh;
-    height: 100svh;
-    object-fit: contain;
-    object-position: center;
+.about-container {
+    max-width: 850px;
+    margin: 45px auto 70px;
+    padding: 0 25px;
+}
+
+.about-content {
+    background: rgba(255, 248, 247, 0.94);
+    padding: 55px 65px;
+    border: 1px solid #e9bdca;
+    box-shadow: 0 5px 25px rgba(80, 50, 50, 0.10);
+    border-radius: 4px;
+    color: #754454;
+}
+
+.about-eyebrow {
+    color: #c65d7b;
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.about-content h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 38px;
+    font-weight: 500;
+    text-align: center;
+    color: #b85b76;
+    margin-bottom: 30px;
+}
+
+.about-content p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.about-content .about-signature {
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-size: 22px;
+    color: #c65d7b;
+    margin-top: 35px;
+    margin-bottom: 0;
 }
 
 /* MOBILE ABOUT PAGE */
+
 @media screen and (max-width: 768px) {
 
     body.about {
-        overflow: hidden;
+        background-attachment: scroll;
+        overflow: visible;
     }
 
-    body.about .navbar {
-        position: relative;
-        z-index: 1;
+    .about-container {
+        margin: 25px auto 45px;
+        padding: 0 18px;
     }
 
-    .about-image {
-        width: 100%;
-        height: 100%;
-        object-fit: contain;
-        transform: translateY(8px) scale(1.6);
+    .about-content {
+        padding: 35px 25px;
+    }
+
+    .about-content h1 {
+        font-size: 30px;
+    }
+
+    .about-content p {
+        font-size: 14px;
+        line-height: 1.8;
     }
 }
+
 /* PORTFOLIO PAGE */
 body.portfolio {
     margin: 0;
@@ -280,10 +332,9 @@ font-family: "DM Sans", sans-serif;
 
 .casting-grid {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 45px 30px;
-    max-width: 1250px;
-    margin: auto;
+    grid-template-columns:
+        repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
 }
 
 .project-card {
