@@ -92,6 +92,7 @@ font-family: "DM Sans", sans-serif;
 .navbar a:hover {
     color: #f08ba8;
     text-decoration: overline;
+    font-weight: bold;
 }
 
 /* MOBILE NAVIGATION */
